@@ -1,0 +1,9 @@
+{
+  "name": "waygo-web",
+  "version": "1.0.0",
+  "description": "WAYGO — website open trip (HTML, CSS, Bootstrap, JavaScript, Node.js). Tugas Pemrograman Web.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}
